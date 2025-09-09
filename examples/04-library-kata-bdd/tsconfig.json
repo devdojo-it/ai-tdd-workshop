@@ -1,12 +1,14 @@
 {
   "compilerOptions": {
-    "target": "es6",
-    "module": "commonjs",
-    "outDir": "dist",
-    "rootDir": "src",
-    "strict": true,
     "esModuleInterop": true,
-    "types": ["jest", "node"]
+    "moduleResolution": "node",
+    "module": "commonjs",
+    "target": "es2020",
+    "strict": true
   },
-  "include": ["src", "tests"]
+  "include": [
+    "src",
+    "tests",
+    "steps"
+  ]
 }
