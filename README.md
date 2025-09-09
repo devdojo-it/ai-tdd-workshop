@@ -13,7 +13,7 @@ This is a monorepo using npm workspaces. All dependencies are managed at the roo
 
 ```bash
 # Clone the repository
-git clone <repository-url>
+git clone https://github.com/devdojo-it/ai-tdd-workshop.git
 cd ai-tdd-workshop
 
 # Install all dependencies for all workspaces
