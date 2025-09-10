@@ -12,3 +12,22 @@ describe('roman numbers', () => {
         expect(result).toBe('');
     });
 });
+
+describe('roman numbers 2', () => {
+    test.each([
+        [1, 'I'],
+        [2, 'II'],
+        [3, 'III'],
+        [4, 'IV'],
+        [5, 'V'],
+        [6, 'VI'],
+        [7, 'VII'],
+        [8, 'VIII'],
+        [9, 'IX'],
+        [10, 'X'],
+    ])('should convert %i to %s', (value, expectedResult) => {
+        const result = convertToRomanNumbers(value);
+
+        expect(result).toBe(expectedResult);
+    });
+});

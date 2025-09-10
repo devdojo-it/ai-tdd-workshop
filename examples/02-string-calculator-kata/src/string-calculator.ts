@@ -1,3 +1,13 @@
 export function stringCalculator(value: string): number {
-    return 0;
+    if (value === '') {
+        return 0;
+    }
+
+    const numbers = value
+        .replace("\n", ',')
+        .split(',')
+        .map(Number);
+
+    return numbers.reduce((carry, value) => carry + value, 0);
+
 }
